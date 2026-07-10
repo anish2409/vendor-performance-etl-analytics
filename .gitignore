@@ -1,0 +1,18 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+log/
+venv/
+.env
+
+# Large raw data and database files
+inventory.db
+*.db
+*.sqlite
+*.sqlite3
+data/purchases.csv
+data/sales.csv
+
+# OS files
+.DS_Store
+Thumbs.db
